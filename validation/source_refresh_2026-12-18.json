@@ -1,0 +1,179 @@
+{
+ "refreshed_at_utc": "2026-12-18T16:13:33Z",
+ "release": "2026-12-18.1",
+ "scope": "Monthly-style source refresh executed interactively: OCS 2Q/3Q2026 Planillas added; CMS SCC enrollment moved from 2026-08 to 2026-12; CMS Star Ratings moved from 2026 to 2027; HRSA HPSA moved from 3Q FY2026 (07-01-2026) to 4Q FY2026 (10-01-2026). CY2027 MA rate book and FY2025 SEC 10-Ks unchanged (no newer official release as of 12-18-2026).",
+ "method": {
+  "ocs": "PDFs downloaded from docs.pr.gov; pdftotext -layout parsed (company Total column pp.1-3, coverage table p.4); independent pdftotext -raw cross-check of all 120 embedded 2Q/3Q values; p1-3 totals reconciled to p4 totals; coverage rows summed to totals.",
+  "cms_enrollment": "Full December 2026 SCC ZIP; State=PR rows; numeric Enrolled summed by contract; suppressed (\".\") rows excluded and not imputed; 5,524 PR rows, 206 contracts, 78 municipalities, 7 contracts with numeric values.",
+  "cms_stars": "2027 Star Ratings data tables ZIP (Oct 8 2026); Summary Ratings CSV rows for the 7 PR-reporting contracts.",
+  "hrsa": "GenerateHPSAQuarterlyReport PDF (4Q FY2026, as of 09-30-2026, data as of 10-01-2026); Puerto Rico rows of Tables 3, 4, 5.",
+  "links": "58 unique external URLs: 51 returned 200 through the session proxy; 7 (sec.gov, content.naic.org) returned 403 to the proxy but 200 through an independent fetch service on 12-18-2026.",
+  "browser_qa": "Playwright/Chromium: 6 periods x 16 pages, 0 errors, 141 charts drawn, 28 CSV export types."
+ },
+ "source_sha256": {
+  "2026.1Q Planilla.pdf": "6dff6faf9ff842547748a87d6cb3fa36fd059effef19d719c5ae2bdee75c5a1e",
+  "2026.2Q Planilla.pdf": "421d35520c7206cc6240d6a32b39a2fb7b026c92b2bf8509c763e37f51dd8234",
+  "2026.3Q Planilla.pdf": "bfe9ec301468d40254e58b0fe94f4832e0555a5fba1f36c5e62d06c7aa789541",
+  "ma-enrollment-state-county-contract-december-2026-full-version.zip": "c8d9d931208ce3fefff33438b0b36c16a76e7869e0899b5c1e622e7dcc06dd54",
+  "2027-star-ratings-data-tables-oct-8-2026.zip": "2704032d3f72e71a763aac075a8449e382ca07834417b1da53995b70d54e9967",
+  "BCD_HPSA_SCR50_Qtr_Smry.pdf (downloaded 2026-12-18)": "f8ae0aa695eb7b9639926cdb7d0edbfc9be8f16cccfcf4e00f417f07b698660d"
+ },
+ "ocs_quarterly": {
+  "1Q2026": {
+   "period_end": "MARCH 31, 2026",
+   "prepared": [
+    "07/13/2026"
+   ],
+   "market": {
+    "prem": 4525571406,
+    "claims": 3762741555,
+    "lives": 2988792
+   }
+  },
+  "2Q2026": {
+   "period_end": "JUNE 30, 2026",
+   "prepared": [
+    "08/21/2026",
+    "08/24/2026"
+   ],
+   "market": {
+    "prem": 9027624328,
+    "claims": 7811495755,
+    "lives": 2982720
+   }
+  },
+  "3Q2026": {
+   "period_end": "SEPTEMBER 30, 2026",
+   "prepared": [
+    "12/07/2026"
+   ],
+   "market": {
+    "prem": 13842103375,
+    "claims": 11972670626,
+    "lives": 2980605
+   }
+  }
+ },
+ "cms_enrollment_2026_12": {
+  "reported_numeric_enrollment": 683250,
+  "principal_pr_organizations_enrollment": 683225,
+  "contracts": [
+   {
+    "contract": "H5577",
+    "org": "MCS ADVANTAGE, INC.",
+    "plan": "HMO/HMOPOS",
+    "enrollment": 360741,
+    "numericCounties": 78,
+    "totalCounties": 78
+   },
+   {
+    "contract": "H5774",
+    "org": "TRIPLE S ADVANTAGE, INC.",
+    "plan": "HMO/HMOPOS",
+    "enrollment": 121774,
+    "numericCounties": 78,
+    "totalCounties": 78
+   },
+   {
+    "contract": "H4004",
+    "org": "MMM HEALTHCARE, LLC",
+    "plan": "HMO/HMOPOS",
+    "enrollment": 100957,
+    "numericCounties": 78,
+    "totalCounties": 78
+   },
+   {
+    "contract": "H4003",
+    "org": "MMM HEALTHCARE, LLC",
+    "plan": "HMO/HMOPOS",
+    "enrollment": 93457,
+    "numericCounties": 78,
+    "totalCounties": 78
+   },
+   {
+    "contract": "H4005",
+    "org": "TRIPLE S ADVANTAGE, INC.",
+    "plan": "Local PPO",
+    "enrollment": 6296,
+    "numericCounties": 61,
+    "totalCounties": 78
+   },
+   {
+    "contract": "H2001",
+    "org": "SIERRA HEALTH AND LIFE INSURANCE COMPANY, INC.",
+    "plan": "Local PPO",
+    "enrollment": 13,
+    "numericCounties": 1,
+    "totalCounties": 78
+   },
+   {
+    "contract": "H5522",
+    "org": "AETNA LIFE INSURANCE COMPANY",
+    "plan": "Local PPO",
+    "enrollment": 12,
+    "numericCounties": 1,
+    "totalCounties": 78
+   }
+  ]
+ },
+ "cms_stars_2027": {
+  "H5577": {
+   "partC": 5.0,
+   "partD": 4.5
+  },
+  "H5774": {
+   "partC": 4.5,
+   "partD": 5.0
+  },
+  "H4004": {
+   "partC": 4.5,
+   "partD": 4.5
+  },
+  "H4003": {
+   "partC": 4.5,
+   "partD": 4.5
+  },
+  "H4005": {
+   "partC": 4.5,
+   "partD": 5.0
+  },
+  "H2001": {
+   "partC": 4.5,
+   "partD": 4.0
+  },
+  "H5522": {
+   "partC": 4.5,
+   "partD": 4.0
+  }
+ },
+ "hrsa_4q_fy2026": {
+  "primary_care": {
+   "designations": 43,
+   "population": 574059,
+   "pct_need_met": 28.9,
+   "practitioners_needed": 138
+  },
+  "dental": {
+   "designations": 100,
+   "population": 2292005,
+   "pct_need_met": 48.02,
+   "practitioners_needed": 297
+  },
+  "mental_health": {
+   "designations": 75,
+   "population": 1140925,
+   "pct_need_met": 8.31,
+   "practitioners_needed": 70
+  },
+  "changes_vs_3q_fy2026": "designations +1 in each of the three disciplines; populations, percent of need met and practitioners needed unchanged"
+ },
+ "counts": {
+  "ocs_values_checked": 120,
+  "cms_enrollment_fields": 9,
+  "cms_star_fields": 14,
+  "hrsa_fields": 12,
+  "links_checked": 58,
+  "links_live": 58,
+  "mismatches": 0
+ }
+}

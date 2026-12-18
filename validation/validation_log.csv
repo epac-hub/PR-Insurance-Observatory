@@ -458,3 +458,164 @@ CMS MA enrollment Sep 2026,,Principal PR orgs (MCS+MMM+Triple-S) enrollment,"681
 CMS MA enrollment Sep 2026,,Suppression token for <=10 enrollees,'*','.' (readme text says '* = 10 or less' but every suppressed cell in the file is '.'; zero '*' cells in file),enroll: SCC_Enrollment_MA_2026_09.csv (State=PR),NO,2026-09-14T16:21:02Z
 CMS MA enrollment Sep 2026,,Humana PR contract rows,(not stated),"YES - 11 Humana contracts have PR rows, all suppressed: H2029 HUMANA INSURANCE OF PUERTO RICO, INC. Local PPO (78 rows), H1036, H5216, H6622, H5525, H7284, H3533, H0473, H1468, H4141, X0001 LI NET",enroll: SCC_Enrollment_MA_2026_09.csv (State=PR),N/A,2026-09-14T16:21:02Z
 CMS MA enrollment Sep 2026,,Other PR contracts omitted by site,none listed,"192 other contracts appear in PR rows; ALL have zero numeric cells (every row '.'), so their reportable enrollment is 0 (omission does not change totals)",enroll: SCC_Enrollment_MA_2026_09.csv (State=PR),OMISSION (0 enrollment),2026-09-14T16:21:02Z
+OCS Planilla,2Q2026 YTD,TOTAL premium (detail page),9027624328,9027624328,p1 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,TOTAL premium (summary page),9027624328,9027624328,p4 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,TOTAL claims (detail page),7811495755,7811495755,p2 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,TOTAL claims (summary page),7811495755,7811495755,p4 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,TOTAL lives (detail page),2982720,2982720,p3 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,TOTAL lives (summary page),2982720,2982720,p4 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Platinum premium (summary),3167083683,3167083683,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Platinum claims (summary),2626373953,2626373953,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Platinum lives (summary),329060,329060,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Health Plan (Vital) premium (summary),2457793708,2457793708,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Health Plan (Vital) claims (summary),2428146339,2428146339,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Health Plan (Vital) lives (summary),1230123,1230123,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Advantage premium (summary),1594139397,1594139397,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Advantage claims (summary),1314368753,1314368753,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Advantage lives (summary),265976,265976,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Retirees premium (summary),708506596,708506596,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Retirees claims (summary),561728276,561728276,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Retirees lives (summary),97638,97638,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Large Private Group Plans premium (summary),448161933,448161933,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Large Private Group Plans claims (summary),342218542,342218542,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Large Private Group Plans lives (summary),582369,582369,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Private Individual Plans premium (summary),189120039,189120039,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Private Individual Plans claims (summary),138994821,138994821,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Private Individual Plans lives (summary),178862,178862,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Employees premium (summary),183553009,183553009,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Employees claims (summary),160962958,160962958,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Government Employees lives (summary),135231,135231,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Federal Government Employees premium (summary),136384975,136384975,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Federal Government Employees claims (summary),122106047,122106047,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Federal Government Employees lives (summary),60755,60755,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Small Private Group Plans premium (summary),133141963,133141963,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Small Private Group Plans claims (summary),108312892,108312892,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Small Private Group Plans lives (summary),92857,92857,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Supplement Plans premium (summary),9739025,9739025,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Supplement Plans claims (summary),8283174,8283174,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,2Q2026 YTD,Medicare Supplement Plans lives (summary),9849,9849,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,fmhp premium,730766097,730766097,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,fmhp claims paid,677334968,677334968,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,fmhp covered lives,381965,381965,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,huma premium,8903,8903,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,huma claims paid,13811349,13811349,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,huma covered lives,-13,-13,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mcsa premium,2799874777,2799874777,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mcsa claims paid,2366058782,2366058782,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mcsa covered lives,356458,356458,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mmmhc premium,1664178317,1664178317,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mmmhc claims paid,1260719538,1260719538,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mmmhc covered lives,197780,197780,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mmmm premium,645526503,645526503,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mmmm claims paid,673232954,673232954,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mmmm covered lives,282819,282819,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,meno premium,393526647,393526647,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,meno claims paid,364538893,364538893,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,meno covered lives,191278,191278,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,tsa premium,982057410,982057410,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,tsa claims paid,838901804,838901804,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,tsa covered lives,125463,125463,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mcsl premium,279817372,279817372,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mcsl claims paid,219453874,219453874,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,mcsl covered lives,196694,196694,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,tss premium,1462075609,1462075609,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,tss claims paid,1343335195,1343335195,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,2Q2026 YTD,tss covered lives,833963,833963,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,TOTAL premium (detail page),13842103375,13842103375,p1 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,TOTAL premium (summary page),13842103375,13842103375,p4 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,TOTAL claims (detail page),11972670626,11972670626,p2 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,TOTAL claims (summary page),11972670626,11972670626,p4 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,TOTAL lives (detail page),2980605,2980605,p3 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,TOTAL lives (summary page),2980605,2980605,p4 Total row,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Platinum premium (summary),4740930824,4740930824,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Platinum claims (summary),4026111479,4026111479,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Platinum lives (summary),329372,329372,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Health Plan (Vital) premium (summary),3992450794,3992450794,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Health Plan (Vital) claims (summary),3675370626,3675370626,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Health Plan (Vital) lives (summary),1233534,1233534,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Advantage premium (summary),2391578332,2391578332,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Advantage claims (summary),2029046096,2029046096,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Advantage lives (summary),267207,267207,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Retirees premium (summary),1050227328,1050227328,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Retirees claims (summary),852117340,852117340,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Retirees lives (summary),97392,97392,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Large Private Group Plans premium (summary),684732749,684732749,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Large Private Group Plans claims (summary),545687134,545687134,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Large Private Group Plans lives (summary),583448,583448,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Private Individual Plans premium (summary),283499901,283499901,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Private Individual Plans claims (summary),218247738,218247738,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Private Individual Plans lives (summary),177437,177437,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Employees premium (summary),275904689,275904689,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Employees claims (summary),220899725,220899725,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Government Employees lives (summary),129539,129539,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Federal Government Employees premium (summary),208509896,208509896,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Federal Government Employees claims (summary),185137378,185137378,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Federal Government Employees lives (summary),60503,60503,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Small Private Group Plans premium (summary),199563884,199563884,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Small Private Group Plans claims (summary),161812366,161812366,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Small Private Group Plans lives (summary),92464,92464,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Supplement Plans premium (summary),14704978,14704978,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Supplement Plans claims (summary),58240744,58240744,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla,3Q2026 YTD,Medicare Supplement Plans lives (summary),9709,9709,p4 coverage row; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,fmhp premium,1079093392,1079093392,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,fmhp claims paid,1000376713,1000376713,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,fmhp covered lives,361732,361732,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,huma premium,-523696,-523696,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,huma claims paid,14346095,14346095,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,huma covered lives,-18,-18,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mcsa premium,4198756710,4198756710,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mcsa claims paid,3635639336,3635639336,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mcsa covered lives,359192,359192,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mmmhc premium,2468981048,2468981048,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mmmhc claims paid,1947540237,1947540237,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mmmhc covered lives,195753,195753,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mmmm premium,1118209789,1118209789,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mmmm claims paid,1020733407,1020733407,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mmmm covered lives,282682,282682,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,meno premium,596899970,596899970,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,meno claims paid,567721911,567721911,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,meno covered lives,193868,193868,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,tsa premium,1481732120,1481732120,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,tsa claims paid,1276596927,1276596927,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,tsa covered lives,127186,127186,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mcsl premium,422530617,422530617,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mcsl claims paid,333967097,333967097,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,mcsl covered lives,204925,204925,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,tss premium,2372490066,2372490066,p1 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,tss claims paid,2046812480,2046812480,p2 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+OCS Planilla Core 9,3Q2026 YTD,tss covered lives,843832,843832,p3 company Total column; raw-text cross-check,YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,H5577 PR numeric enrollment,360741,360741,SCC_Enrollment_MA_2026_12.csv State=PR sum (suppressed excluded),YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,H5774 PR numeric enrollment,121774,121774,SCC_Enrollment_MA_2026_12.csv State=PR sum (suppressed excluded),YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,H4004 PR numeric enrollment,100957,100957,SCC_Enrollment_MA_2026_12.csv State=PR sum (suppressed excluded),YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,H4003 PR numeric enrollment,93457,93457,SCC_Enrollment_MA_2026_12.csv State=PR sum (suppressed excluded),YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,H4005 PR numeric enrollment,6296,6296,SCC_Enrollment_MA_2026_12.csv State=PR sum (suppressed excluded),YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,H2001 PR numeric enrollment,13,13,SCC_Enrollment_MA_2026_12.csv State=PR sum (suppressed excluded),YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,H5522 PR numeric enrollment,12,12,SCC_Enrollment_MA_2026_12.csv State=PR sum (suppressed excluded),YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,PR reported numeric enrollment (all contracts),683250,683250,SCC_Enrollment_MA_2026_12.csv State=PR,YES,2026-12-18T16:13:33Z
+CMS SCC enrollment,2026-12,"Principal PR organizations enrollment (H5577,H5774,H4004,H4003,H4005)",683225,683225,SCC_Enrollment_MA_2026_12.csv State=PR,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H5577 Part C summary,5.0,5.0,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H5577 Part D summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H5774 Part C summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H5774 Part D summary,5.0,5.0,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H4004 Part C summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H4004 Part D summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H4003 Part C summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H4003 Part D summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H4005 Part C summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H4005 Part D summary,5.0,5.0,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H2001 Part C summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H2001 Part D summary,4.0,4.0,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H5522 Part C summary,4.5,4.5,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+CMS Star Ratings,2027,H5522 Part D summary,4.0,4.0,2027 Star Ratings Data Table - Summary Ratings (Oct 8 2026).csv,YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Primary care HPSA designations,43,43,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 3 p.5, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Primary care practitioners needed,138,138,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 3 p.5, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Primary care population of designated HPSAs,574059,574059,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 3 p.5, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Primary care percent of need met,28.9,28.9,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 3 p.5, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Dental HPSA designations,100,100,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 4 p.8, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Dental practitioners needed,297,297,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 4 p.8, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Dental population of designated HPSAs,2292005,2292005,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 4 p.8, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Dental percent of need met,48.02,48.02,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 4 p.8, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Mental health HPSA designations,75,75,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 5 p.11, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Mental health practitioners needed,70,70,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 5 p.11, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Mental health population of designated HPSAs,1140925,1140925,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 5 p.11, Puerto Rico row",YES,2026-12-18T16:13:33Z
+HRSA HPSA quarterly summary,4Q FY2026 (data as of 10-01-2026),Mental health percent of need met,8.31,8.31,"BCD_HPSA_SCR50_Qtr_Smry.pdf Table 5 p.11, Puerto Rico row",YES,2026-12-18T16:13:33Z
