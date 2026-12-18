@@ -35,7 +35,7 @@ The current interface contains 16 sections:
 
 ## Verified behavior
 
-The dashboard preserves distinct FY2024, FY2025, 2024-vs-2025, and 1Q2026 reporting modes. Areas without verified quarterly source data show an unavailable state rather than substituted, carried-forward, annualized, or inferred values.
+The dashboard preserves distinct FY2024, FY2025, 2024-vs-2025, and 2026 quarterly (1Q, 2Q YTD, 3Q YTD) reporting modes. OCS quarterly Planillas are cumulative year-to-date and are never annualized or differenced. Areas without verified quarterly source data show an unavailable state rather than substituted, carried-forward, annualized, or inferred values.
 
 Every chart includes reading guidance, CSV and JSON exports, source provenance, clickable official links, exact PDF-page or workbook references where applicable, and source-verification timestamps. The interface also provides fullscreen presentation mode and complete-dashboard PDF preparation.
 
